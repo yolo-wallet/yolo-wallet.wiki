@@ -2,9 +2,21 @@
 
 # Default
 
+## URL
+
 /src/clinetAPI의 `api` 함수를 사용해서 호출해야 한다.
 
-예시
+```js
+const baseUrl = process.env.NODE_ENV === 'development' ? 'http://localhost:3000' : 'https://<serverDomainAddress>'
+```
+
+## Header
+
+Content-Type: application/json
+
+
+## 예시
+
 ```js
 import api from "@/clientAPI"
 
@@ -26,8 +38,6 @@ async function getCategories(){
 
 ```ts
 POST /api/expense
-
-Content-Type: application/json
 
 type RequestBody = {
   userId : string
