@@ -141,7 +141,14 @@ type Response = {
 **Request**
 
 ```ts
-PUT /expenses/:expenseId
+PUT /expense/:expenseId
+
+type RequestBody = {
+   userId : string
+   amount? : number
+   category? :string
+   date? : string
+}
 ```
 
 **Response**
@@ -158,7 +165,7 @@ type Response = {
 **Request**
 
 ```ts
-DELETE /expenses/:expenseId
+DELETE /expense/:expenseId
 ```
 
 **Response**
@@ -181,7 +188,7 @@ GET /expenses/calendar?year={year}&month={month}&userId={userId}
 
 **Response**
 ```ts
-Status: 200 OK
+Status: 201 OK
 
 type Expense = {
   id : string
