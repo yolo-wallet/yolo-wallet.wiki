@@ -20,20 +20,20 @@ async function getCategories(){
 
 # API Usage
 
-## 소비 기록 작성 API
+## 1. 소비 기록 작성 API
 
 **Request**
 
 ```ts
-POST /api/expenses
+POST /api/expense
 
 Content-Type: application/json
 
 type RequestBody = {
-  "amount": 100,
-  "userId": "user123",
-  "category": "food",
-  "date": "2023-07-04T10:30:00.000Z"
+  userId : string
+  amount : number
+  category : string
+  date : string
 }
 ```
 
@@ -48,7 +48,7 @@ type Response = {
 }
 ```
 
-## 소비 품목 목록 API
+## 2. 소비 품목 목록 API
 
 **Request**
 
@@ -64,7 +64,7 @@ Status: 200 OK
 type Response = string[]
 ```
 
-## 검색어에 해당하는 소비 항목 및 금액 조회 API
+## 3. 검색어에 해당하는 소비 항목 및 금액 조회 API
 
 **Request**
 
@@ -77,6 +77,7 @@ GET /api/expenses/search?q={keyword}&userId={userId}
 ```ts
 Status: 200 OK
 type Response =  {
+    id : string
     amount : number
     userId : string
     category : string
@@ -86,12 +87,14 @@ type Response =  {
 ```
 const response : Response = [
   {
+    "id" : "blahblah1"
     "amount": 100,
     "userId": "user123",
     "category": "food",
     "date": "2023-07-04T10:30:00.000Z"
   },
   {
+    "id" : "blahblah2"
     "amount": 80,
     "userId": "user456",
     "category": "food",
