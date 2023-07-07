@@ -1,10 +1,10 @@
-[배진호 강사님의 API Document](https://github.com/kdt1-FE/KDT5-M6)과 마이그레이션이 가능하도록 최대한 API의 동작이 같도록 만들었습니다.
+[배진호 강사님의 API Document](https://github.com/kdt1-FE/KDT5-M6)과 마이그레이션이 가능하도록 최대한 API의 동작이 같도록 만듬
 
 # Default
 
-/src/clinetAPI의 `api` 함수를 사용해서 호출해야 합니다.
+/src/clinetAPI의 `api` 함수를 사용해서 호출해야 한다.
 
-e.g
+예시
 ```js
 import api from "@/clientAPI"
 
