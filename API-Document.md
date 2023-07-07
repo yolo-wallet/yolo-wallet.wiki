@@ -1,4 +1,4 @@
-[배진호 강사님의 API Document](https://github.com/kdt1-FE/KDT5-M6)의 API 스펙과 거의 동일하게 제작했다.
+[배진호 강사님의 API Document](https://github.com/kdt1-FE/KDT5-M6)의 API 스펙과 거의 동일하게 제작되었다.
 
 # API Default
 
