@@ -103,7 +103,7 @@ const response : Response = [
 ]
 ```
 
-## 일별, 주별, 월별 소비 조회 API
+## 4. 일별, 주별, 월별 소비 조회 API
 
 **Request**
 
@@ -136,7 +136,7 @@ type Response = {
   }
 ]
 ```
-## 소비 기록 수정 API
+## 5. 소비 기록 수정 API
 
 **Request**
 
@@ -160,7 +160,7 @@ type Response = {
   code : number
 }
 ```
-## 소비 기록 삭제 API Request:
+## 6. 소비 기록 삭제 API Request:
 
 **Request**
 
@@ -179,7 +179,7 @@ type Response = {
 }
 ```
 
-## 소비 기록 달력 호출 API
+## 7. 소비 기록 달력 호출 API
 
 **Request**
 ```ts
