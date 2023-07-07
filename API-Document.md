@@ -1,14 +1,12 @@
-[배진호 강사님의 API Document](https://github.com/kdt1-FE/KDT5-M6)과 마이그레이션이 가능하도록 최대한 API의 동작이 같도록 만듬
+[배진호 강사님의 API Document](https://github.com/kdt1-FE/KDT5-M6)의 API 스펙과 거의 동일하게 제작했다.
 
-# Default
+# API Default
+
+HTTP Request는 `axios`를 사용한다.
 
 ## URL
 
 `/src/clinetAPI/index.ts`의 `api` 함수를 사용해서 호출해야 한다.
-
-```js
-const baseUrl = process.env.NODE_ENV === 'development' ? 'http://localhost:3000' : 'https://<serverDomainAddress>'
-```
 
 ## Header
 
