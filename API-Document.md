@@ -4,7 +4,7 @@
 
 ## URL
 
-/src/clinetAPI의 `api` 함수를 사용해서 호출해야 한다.
+`/src/clinetAPI/index.ts`의 `api` 함수를 사용해서 호출해야 한다.
 
 ```js
 const baseUrl = process.env.NODE_ENV === 'development' ? 'http://localhost:3000' : 'https://<serverDomainAddress>'
