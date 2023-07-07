@@ -80,7 +80,7 @@ type Response =  {
     amount : number
     userId : string
     category : string
-    date : string
+    date : Date
   }[]
 ```
 ```
@@ -100,3 +100,116 @@ const response : Response = [
 ]
 ```
 
+## 일별, 주별, 월별 소비 조회 API
+
+**Request**
+
+```ts
+GET /expenses/summary?period={period}&userId={userId}
+```
+```ts
+type Period = "daily" || "weekly" || "monthly"
+```
+
+**Response**
+
+```ts
+Status: 200 OK
+
+type Response = {
+  _id : Date
+  totalAmount : number
+}[]
+```
+```ts
+[
+  {
+    "_id": "2023-07-04",
+    "totalAmount": 180
+  },
+  {
+    "_id": "2023-07-03",
+    "totalAmount": 80
+  }
+]
+```
+## 소비 기록 수정 API
+
+**Request**
+
+```ts
+PUT /expenses/:expenseId
+```
+
+**Response**
+
+```ts
+Status: 200 OK
+type Response = {
+  message : string
+  code : number
+}
+```
+## 소비 기록 삭제 API Request:
+
+**Request**
+
+```ts
+DELETE /expenses/:expenseId
+```
+
+**Response**
+
+```ts
+Status: 200 OK
+
+type Response = {
+  message : string
+  code : number
+}
+```
+
+## 소비 기록 달력 호출 API
+
+**Request**
+```ts
+GET /expenses/calendar?year={year}&month={month}&userId={userId}
+```
+
+**Response**
+```ts
+Status: 200 OK
+
+type Expense = {
+  id : string
+  userId : string
+  amount : number
+  category : string
+  date : Date
+}
+type Response = {
+  [key : string] : Expense[]
+}
+```
+```ts
+{
+  "1": [
+    {
+      "id" : "blahblah1"
+      "amount": 100,
+      "userId": "user123",
+      "category": "food",
+      "date": "2023-07-01T10:30:00.000Z"
+    }
+  ],
+  "4": [
+    {
+      "id" : "blahblabh2"
+      "amount": 80,
+      "userId": "user456",
+      "category": "food",
+      "date": "2023-07-04T14:20:00.000Z"
+    }
+  ]
+}
+```
