@@ -217,7 +217,7 @@ type Response = {
       "amount": 100,
       "userId": "user123",
       "category": "food",
-      "date": "2023-07-01T10:30:00.000Z"
+      "date": "2023-07-01"
     }
   ],
   "4": [
@@ -226,7 +226,7 @@ type Response = {
       "amount": 80,
       "userId": "user456",
       "category": "food",
-      "date": "2023-07-04T14:20:00.000Z"
+      "date": "2023-07-04"
     }
   ]
 }
